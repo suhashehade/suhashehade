@@ -43,6 +43,14 @@
 
 ---
 
+### ☁️ DevOps & Cloud
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,gcp,rabbitmq" />
+</p>
+
+---
+
 ## 🧠 Product Mindset
 
 ✨ I don’t just ship features — I solve real problems. 
