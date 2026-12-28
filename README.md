@@ -51,6 +51,15 @@
 
 ---
 
+### 🧪 Testing
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vitest,xunit" />
+  <img src="https://shields.io" />
+</p>
+
+---
+
 ## 🧠 Product Mindset
 
 ✨ I don’t just ship features — I solve real problems. 
