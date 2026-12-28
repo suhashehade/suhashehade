@@ -19,51 +19,76 @@
 ## 🚀 Tech Stack
 
 ### 🎨 Frontend
-<p align="left">
-  <img src="https://skillicons.dev" />
-  <img src="https://worldvectorlogo.com" width="48" height="48"/>
-</p>
 
-### ⚙️ Backend & Architecture
 <p align="left">
-  <img src="https://skillicons.dev" />
-</p>
-
-### 🗄️ Databases & Cloud / DevOps
-<p align="left">
-  <img src="https://skillicons.dev" />
+ <img src="https://skillicons.dev/icons?i=react,vite,nextjs,bootstrap,tailwind,css,html,ts,js,jquery" />
+ <img src="https://cdn.worldvectorlogo.com/logos/material-ui-1.svg" width="48" height="48"/>
 </p>
 
 ---
 
-## 🛠️ Featured Engineering Work
+### ⚙️ Backend
 
-- **[Travel Accommodation Booking Platform](https://github.com)** — Full-stack booking system built with Vertical Slice Architecture, JWT/RBAC, background job processing via RabbitMQ (cutting checkout latency by ~65%), and automated testing.
-- **[Nexus-Hooks](https://github.com)** — Dockerized, event-driven webhook processing pipeline (7 microservices) ingesting store orders and syncing with shipping & accounting systems.
-- **AI Proofreading & Writing Platform** — Full-stack Next.js application featuring fine-tuned GPT-4 models for grammar detection and custom Tiptap rich-text editor extensions.
+<p align="left">
+ <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+---
+
+### 🗄️ Databases
+
+<p align="left">
+ <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
+</p>
+
+---
+
+## 🧠 Product Mindset
+
+✨ I don’t just ship features — I solve real problems. 
+
+- User-first thinking 
+- Business-oriented decisions 
+- Clean & scalable architecture 
+- Clear documentation & communication 
+- From idea → MVP → Production 
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://vercel.app" />
-  <img src="https://vercel.app" />
+ <img src="https://github-readme-stats.vercel.app/api?username=suhashehadeh&show_icons=true&theme=tokyonight" />
+ <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suhashehadeh&layout=compact&theme=tokyonight" />
 </p>
+
+---
+
+## 🌟 What You'll Find Here
+
+- Real-world full-stack applications 
+- Structured & maintainable codebases 
+- Clean UI implementations 
+- Scalable backend architectures 
+- Continuous learning & experimentation 
 
 ---
 
 ## 🤝 Let's Connect
 
-<p align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io"/>
-  </a>
-  <a href="https://boot.dev" target="_blank">
-    <img src="https://shields.io"/>
-  </a>
+<p align="left">
+ <a href="https://www.linkedin.com/in/suhashehadeh/" target="_blank">
+ <img src="https://img.shields.io/badge/LinkedIn-Suha%20Shehadeh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+ </a>
+
+ <a href="https://www.boot.dev/u/suhashehade" target="_blank">
+ <img src="https://img.shields.io/badge/Boot.dev-Profile-1E90FF?style=for-the-badge&logo=code&logoColor=white"/>
+ </a>
+ <p align="center">
+ <img src="https://api.boot.dev/v1/users/public/6f72aaac-30b9-428e-8446-77af0491961a/thumbnail" >
+</p>
 </p>
 
-<p align="center">
-  <img src="https://boot.dev" />
-</p>
+---
+
+<h3 align="center">Always Learning. Always Building. Always Improving.</h3>
