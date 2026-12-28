@@ -30,7 +30,7 @@
 ### ⚙️ Backend
 
 <p align="left">
- <img src="https://skillicons.dev/icons?i=nodejs,express,asp.net" />
+ <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,cs" />
 </p>
 
 ---
