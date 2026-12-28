@@ -54,8 +54,8 @@
 ### 🧪 Testing
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=vitest,xunit" />
-  <img src="https://shields.io" />
+  <img src="https://skillicons.dev/icons?i=vitest" />
+  <img src="https://shields.io/badge/xUnit-Unit%20Testing-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 </p>
 
 ---
